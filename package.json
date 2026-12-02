@@ -1,0 +1,17 @@
+{
+  "name": "akool-rest-v3-mcp-poc",
+  "version": "0.1.0",
+  "description": "Zero-dependency Node.js Model Context Protocol (MCP) server wrapping Akool REST OpenAPI v3 (Video Translation, Talking Photo, Language Catalog, Async Polling).",
+  "type": "module",
+  "bin": {
+    "akool-mcp": "./src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/server.test.mjs",
+    "start": "node ./src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
